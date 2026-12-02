@@ -1,0 +1,92 @@
+
+request,category
+"Your account has been locked. Click this link to verify your password immediately.",Phishing
+"Your bank account will be suspended unless you confirm your login information.",Phishing
+"Congratulations! You won a prize. Enter your password to claim it.",Phishing
+"Your school email will be deleted. Click here to restore access.",Phishing
+"Please verify your account details using this unfamiliar website.",Phishing
+"Your package is delayed. Pay a small fee using this link.",Phishing
+"Someone accessed your account. Sign in here to secure it.",Phishing
+"Your payment failed. Enter your credit card information again.",Phishing
+"Urgent security alert. Confirm your password to avoid account closure.",Phishing
+"Your computer is infected. Download this attachment immediately.",Phishing
+"Your Microsoft account needs verification. Click the link below.",Phishing
+"Your student account is on hold. Confirm your personal information.",Phishing
+"Unusual activity detected. Log in through this link to prevent suspension.",Phishing
+"Your subscription has expired. Update your payment details here.",Phishing
+"Your tax refund is ready. Submit your banking information to receive it.",Phishing
+"Your email storage is full. Sign in to increase your storage.",Phishing
+"Your account has been selected for a security review. Verify your identity.",Phishing
+"Your delivery address is incorrect. Update it using this link.",Phishing
+"Your password expires today. Click here to keep your account active.",Phishing
+"Your payroll information is missing. Submit your bank details immediately.",Phishing
+"Your account will be permanently disabled. Verify your identity now.",Phishing
+"An administrator needs your password to complete an urgent account update.",Phishing
+"Your online banking access is restricted. Confirm your details immediately.",Phishing
+"Click this link to receive your unexpected refund.",Phishing
+"Your school files are at risk. Enter your login information to recover them.",Phishing
+"Your account has suspicious activity. Open the attached file to fix it.",Phishing
+"Confirm your identity to receive your free gift card.",Phishing
+"Your payment account is frozen. Verify your information now.",Phishing
+"Your email password was changed. Click here if this was not you.",Phishing
+"Final warning: Your account will close unless you sign in immediately.",Phishing
+"Get our weekly newsletter with updates and helpful articles.",Spam
+"Congratulations! You have been selected for a special promotional offer.",Spam
+"Buy one product and get another one free this weekend.",Spam
+"Limited time sale. Shop our latest collection today.",Spam
+"Subscribe to receive discounts and promotional announcements.",Spam
+"Enter our giveaway for a chance to win a new tablet.",Spam
+"Special offer! Save money on selected products today.",Spam
+"Check out our new products and seasonal deals.",Spam
+"Earn rewards by joining our promotional mailing list.",Spam
+"Don't miss our weekend sale with discounts on many items.",Spam
+"Sign up today to receive coupons and exclusive offers.",Spam
+"Try our new service with a limited introductory discount.",Spam
+"Join our mailing list for product announcements.",Spam
+"Summer clearance sale starts today. Visit our store.",Spam
+"Get special deals when you subscribe to our updates.",Spam
+"Enter our contest for a chance to win a shopping voucher.",Spam
+"New collection available now with special launch pricing.",Spam
+"Receive promotional updates about upcoming sales.",Spam
+"Shop today for discounts on selected electronics.",Spam
+"Take advantage of our seasonal promotional offers.",Spam
+"Your favorite products are on sale this week.",Spam
+"Subscribe now to hear about our latest promotions.",Spam
+"Save on your next purchase with our special coupon.",Spam
+"Check out these exciting deals from our online store.",Spam
+"Join our rewards program for shopping discounts.",Spam
+"Special announcement: Our store is offering a weekend promotion.",Spam
+"Get notified about new products and upcoming sales.",Spam
+"Enjoy a limited-time discount on selected clothing.",Spam
+"Visit our website to explore our latest promotional offers.",Spam
+"Receive our monthly newsletter featuring special deals.",Spam
+"Your assignment is due Friday. Please review the class instructions.",Legitimate
+"Hi, are we still meeting for the group project tomorrow?",Legitimate
+"The school library will close at 4 PM today.",Legitimate
+"Please find the meeting notes attached from yesterday.",Legitimate
+"Your appointment is confirmed for Tuesday at 10 AM.",Legitimate
+"Thank you for submitting your homework.",Legitimate
+"The team presentation has been moved to Thursday.",Legitimate
+"Here is the link to our class study guide.",Legitimate
+"Please remember to bring your notebook to class.",Legitimate
+"Your order confirmation is available in your customer account.",Legitimate
+"The school office will be closed during the holiday.",Legitimate
+"Can you send me the notes from today's lesson?",Legitimate
+"Our project meeting starts at 2 PM in room 104.",Legitimate
+"Your registration was successfully completed.",Legitimate
+"The teacher posted a new assignment on the class website.",Legitimate
+"Thank you for contacting our customer support team.",Legitimate
+"Your requested password reset instructions are available on the official website.",Legitimate
+"The monthly school newsletter is now available.",Legitimate
+"Please review the attached document for tomorrow's meeting.",Legitimate
+"Your appointment reminder is for Wednesday afternoon.",Legitimate
+"The science club meeting will take place after school.",Legitimate
+"Your library book is due next Monday.",Legitimate
+"We received your support request and will respond soon.",Legitimate
+"The office will send the updated schedule tomorrow.",Legitimate
+"Please confirm whether you can attend the team meeting.",Legitimate
+"Your school account settings were updated successfully.",Legitimate
+"The final project guidelines are posted in the classroom.",Legitimate
+"Thank you for registering for the school event.",Legitimate
+"Your receipt is available in your account order history.",Legitimate
+"Please contact the school office if you have questions.",Legitimate
